@@ -1,0 +1,10 @@
+{
+  "name": "jack-games",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "node --test",
+    "start": "npx --yes http-server@14 . -c-1 -p 8080"
+  }
+}

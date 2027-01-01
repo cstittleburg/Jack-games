@@ -1,0 +1,27 @@
+body {
+  margin: 0;
+  padding: 12px;
+  background: #0b132b;
+  color: white;
+  font-family: system-ui, sans-serif;
+  text-align: center;
+}
+a { color: #fca311; }
+p { margin: 8px 0; }
+canvas {
+  max-width: 100%;
+  max-height: calc(100vh - 110px);
+  border-radius: 8px;
+  touch-action: none; /* holding a finger on the game should not scroll the page */
+  user-select: none;
+  -webkit-user-select: none;
+}
+.menu { list-style: none; padding: 0; font-size: 1.5rem; }
+.menu a {
+  display: inline-block;
+  margin: 8px;
+  padding: 16px 24px;
+  border-radius: 12px;
+  background: #1c2541;
+  text-decoration: none;
+}
