@@ -5,16 +5,19 @@ body {
   color: white;
   font-family: system-ui, sans-serif;
   text-align: center;
+  touch-action: manipulation; /* double tapping should not zoom */
+  user-select: none; /* holding a finger down should not select text */
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+  -webkit-tap-highlight-color: transparent;
 }
 a { color: #fca311; }
 p { margin: 8px 0; }
 canvas {
   max-width: 100%;
-  max-height: calc(100vh - 110px);
+  max-height: calc(100svh - 120px);
   border-radius: 8px;
   touch-action: none; /* holding a finger on the game should not scroll the page */
-  user-select: none;
-  -webkit-user-select: none;
 }
 h1 { margin: 24px 0; font-size: clamp(2.5rem, 10vw, 5rem); color: gold; }
 .menu {

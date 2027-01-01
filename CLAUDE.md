@@ -48,9 +48,11 @@ Use relative links only: the site is served from a subfolder, so links starting 
    For a test added after the code, break the code on purpose to prove the test catches it.
    Do this quietly; Jack doesn't need to hear about it.
 3. Play-test drawing and controls in a real browser, because the tests don't cover those.
-   The games are mostly played in the browser on an iPhone or iPad, so design for fingers first:
+   The games are mostly played in Chrome on an iPhone, and sometimes an iPad, so design for fingers first:
    big touch targets, nothing that needs a keyboard, mouse hover or right-click, and a layout that
    fits both screens. Keyboard controls are a bonus.
+   Chrome on iPhone normally runs on Apple's WebKit, the same engine as Safari, so check that features
+   work in Safari for iOS. Desktop Chrome in phone mode is not proof. Size things with `svh`, not `vh`.
 4. Commit each time something works, so any change can be undone.
 5. When his parent asks about a choice, explain the options, which was picked, and what it costs.
 
