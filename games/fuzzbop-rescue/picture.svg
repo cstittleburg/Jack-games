@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240">
+  <rect width="320" height="240" fill="#8fd3ff"/>
+  <rect y="185" width="320" height="55" fill="#58b368"/>
+  <g stroke="#333" stroke-width="3">
+    <path fill="#c62f4b" d="M225 90l-25 105h95l-25-105z"/>
+    <rect x="215" y="60" width="62" height="135" rx="31" fill="#4f9a3a"/>
+    <path fill="gold" d="M220 66l-4-36 16 16 14-22 14 22 16-16-4 36z"/>
+  </g>
+  <circle cx="235" cy="95" r="7" fill="white"/><circle cx="258" cy="95" r="7" fill="white"/>
+  <circle cx="233" cy="96" r="3"/><circle cx="256" cy="96" r="3"/>
+  <path d="M225 83l16 6M268 83l-16 6M222 116q12 10 24 0q12 10 24 0" stroke="#222" stroke-width="5" fill="none"/>
+  <g stroke="#a8325f" stroke-width="4">
+    <path d="M75 110q-25-20-22-45M110 110q25-20 22-45" fill="none"/>
+    <circle cx="53" cy="62" r="10" fill="white"/><circle cx="132" cy="62" r="10" fill="white"/>
+    <circle cx="92" cy="145" r="48" fill="#ff7fa8" stroke-dasharray="9 4"/>
+  </g>
+  <path d="M46 130a47 47 0 0 1 92 0z" fill="#cfd8e3" stroke="#66758a" stroke-width="4"/>
+  <path d="M52 168q40 14 80 0q-12 25-40 26q-28-1-40-26z" fill="#cfd8e3" stroke="#66758a" stroke-width="4"/>
+  <circle cx="78" cy="146" r="10" fill="white"/><circle cx="108" cy="146" r="10" fill="white"/>
+  <circle cx="81" cy="147" r="5"/><circle cx="111" cy="147" r="5"/>
+  <path d="M84 161q9 8 18 0" stroke="#222" stroke-width="4" fill="none"/>
+  <path d="M135 135h36v22q-4 20-18 26q-14-6-18-26z" fill="#4d7cff" stroke="#66758a" stroke-width="4"/>
+</svg>
