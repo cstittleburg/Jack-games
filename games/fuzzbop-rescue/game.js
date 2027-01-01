@@ -82,52 +82,52 @@ function at(x, y, size, drawIt) {
 
 // --- The characters. Each is drawn with its feet at 0,0. ---
 
+// The Fuzzbops are banana knights. Each has its own color of pom-poms and boots.
 const FRIENDS = [
-  { fur: '#ff7fa8', edge: '#a8325f' },
-  { fur: '#5fd6a2', edge: '#1f7d57' },
-  { fur: '#b48cff', edge: '#5f3bb0' },
+  { trim: '#ff5c93', edge: '#a8325f' },
+  { trim: '#3fcf8e', edge: '#1f7d57' },
+  { trim: '#a678ff', edge: '#5f3bb0' },
 ];
 const STEEL = '#cfd8e3';
 const STEEL_EDGE = '#66758a';
+const BANANA = 'M12-88C-38-80-46-12 2-4Q12-2 17-10C7-28 9-60 24-82Z';
 
-function fuzzbop(x, y, size, { fur, edge }, armor, step = 0) {
+function fuzzbop(x, y, size, { trim, edge }, armor, step = 0) {
   at(x, y, size, () => {
     const swing = Math.sin(step) * 5;
     for (const side of [-1, 1]) {
       pen.beginPath();
-      pen.ellipse(side * 11 + side * swing, -4, 10, 6, 0, 0, TAU);
-      paint(edge);
-      pen.beginPath(); // bendy antennas with pom-poms
-      pen.moveTo(side * 9, -48);
-      pen.quadraticCurveTo(side * 24, -58, side * 22 + swing, -74);
-      paint(null, edge);
-      circle(side * 22 + swing, -76, 6, 'white', edge, 2);
+      pen.ellipse(side * 10 + side * swing, -3, 9, 6, 0, 0, TAU);
+      paint(trim, edge, 2);
     }
-    pen.beginPath(); // a round, fluffy body
-    for (let i = 0; i <= 72; i++) {
-      const turn = (i / 72) * TAU;
-      const r = 27 + (i % 4 === 0 ? 3 : 0);
-      pen.lineTo(Math.cos(turn) * r, -32 + Math.sin(turn) * r);
+    for (const [fromX, toX] of [[-8, -26], [2, -2]]) { // bendy antennas with pom-poms
+      shape(`M${fromX}-76Q${toX}-86 ${toX + swing}-102`, null, edge);
+      circle(toX + swing, -104, 6, trim, edge, 2);
     }
-    paint(fur, edge, 2);
-    for (const side of [-1, 1]) {
-      circle(side * 9 + 3, -33, 6.5, 'white');
-      circle(side * 9 + 5, -32, 3.2, '#222');
-    }
-    shape('M-3-22q6 6 12 0', null, '#222', 2.5);
+    shape('M14-82l6-17 10 3-5 17z', '#7a5a1e', '#4d3710', 2); // stem
+    shape(BANANA, '#ffd93b', '#a87900', 2.5);
+    shape('M2-4Q12-2 17-10L11-16Q4-14-5-8Z', '#7a5a1e'); // brown tip
+    shape('M4-80C-28-66-31-28-8-11', null, '#e0ac1c', 2.5); // ridge down the peel
 
     // Armor comes off one piece at a time: shield, then chest plate, then helmet.
+    pen.save();
+    pen.clip(new Path2D(BANANA));
     if (armor >= 1) {
-      shape('M-28-41a29 29 0 0 1 56 0z', STEEL, STEEL_EDGE, 2.5);
-      shape('M-16-53q8-7 16-8', null, 'white', 3);
+      shape('M-50-95h85v35h-85z', STEEL, STEEL_EDGE, 3);
+      shape('M-16-66q6-10 16-14', null, 'white', 3);
     }
-    if (armor >= 2) {
-      shape('M-25-18q25 9 50 0q-7 15-25 16q-18-1-25-16z', STEEL, STEEL_EDGE, 2.5);
-      circle(0, -8, 3, 'gold');
-    }
+    if (armor >= 2) shape('M-50-33q40 6 70-1v20q-35 6-70 0z', STEEL, STEEL_EDGE, 3);
+    pen.restore();
+    if (armor >= 2) circle(-5, -21, 3, 'gold');
+
+    circle(-11, -51, 6, 'white', '#a87900', 1);
+    circle(4, -51, 6, 'white', '#a87900', 1);
+    circle(-9, -50, 3, '#222');
+    circle(6, -50, 3, '#222');
+    shape('M-8-41q6 6 12 0', null, '#222', 2.5);
     if (armor >= 3) {
-      shape('M20-36h22v13q-2 12-11 16q-9-4-11-16z', '#4d7cff', STEEL_EDGE, 2.5);
-      circle(31, -24, 4, 'gold');
+      shape('M14-38h22v13q-2 12-11 16q-9-4-11-16z', '#4d7cff', STEEL_EDGE, 2.5);
+      circle(25, -26, 4, 'gold');
     }
   });
 }

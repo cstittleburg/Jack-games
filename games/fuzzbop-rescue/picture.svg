@@ -9,15 +9,18 @@
   <circle cx="235" cy="95" r="7" fill="white"/><circle cx="258" cy="95" r="7" fill="white"/>
   <circle cx="233" cy="96" r="3"/><circle cx="256" cy="96" r="3"/>
   <path d="M225 83l16 6M268 83l-16 6M222 116q12 10 24 0q12 10 24 0" stroke="#222" stroke-width="5" fill="none"/>
-  <g stroke="#a8325f" stroke-width="4">
-    <path d="M75 110q-25-20-22-45M110 110q25-20 22-45" fill="none"/>
-    <circle cx="53" cy="62" r="10" fill="white"/><circle cx="132" cy="62" r="10" fill="white"/>
-    <circle cx="92" cy="145" r="48" fill="#ff7fa8" stroke-dasharray="9 4"/>
+  <g transform="translate(95 212) scale(1.75)">
+    <clipPath id="peel"><path d="M12-88C-38-80-46-12 2-4Q12-2 17-10C7-28 9-60 24-82Z"/></clipPath>
+    <g fill="#ff5c93" stroke="#a8325f" stroke-width="2"><ellipse cx="-10" cy="-3" rx="9" ry="6"/><ellipse cx="10" cy="-3" rx="9" ry="6"/></g>
+    <path d="M-8-76Q-26-86-26-102M2-76Q-2-86-2-102" fill="none" stroke="#a8325f" stroke-width="3"/>
+    <g fill="#ff5c93" stroke="#a8325f" stroke-width="2"><circle cx="-26" cy="-104" r="6"/><circle cx="-2" cy="-104" r="6"/></g>
+    <path d="M14-82l6-17 10 3-5 17z" fill="#7a5a1e"/>
+    <path d="M12-88C-38-80-46-12 2-4Q12-2 17-10C7-28 9-60 24-82Z" fill="#ffd93b" stroke="#a87900" stroke-width="2.5"/>
+    <path d="M2-4Q12-2 17-10L11-16Q4-14-5-8Z" fill="#7a5a1e"/>
+    <path d="M4-80C-28-66-31-28-8-11" fill="none" stroke="#e0ac1c" stroke-width="2.5"/>
+    <g clip-path="url(#peel)" fill="#cfd8e3" stroke="#66758a" stroke-width="3"><path d="M-50-95h85v35h-85z"/><path d="M-50-33q40 6 70-1v20q-35 6-70 0z"/></g>
+    <circle cx="-11" cy="-51" r="6" fill="white"/><circle cx="4" cy="-51" r="6" fill="white"/><circle cx="-9" cy="-50" r="3"/><circle cx="6" cy="-50" r="3"/>
+    <path d="M-8-41q6 6 12 0" fill="none" stroke="#222" stroke-width="2.5"/>
+    <path d="M14-38h22v13q-2 12-11 16q-9-4-11-16z" fill="#4d7cff" stroke="#66758a" stroke-width="2.5"/><circle cx="25" cy="-26" r="4" fill="gold"/>
   </g>
-  <path d="M46 130a47 47 0 0 1 92 0z" fill="#cfd8e3" stroke="#66758a" stroke-width="4"/>
-  <path d="M52 168q40 14 80 0q-12 25-40 26q-28-1-40-26z" fill="#cfd8e3" stroke="#66758a" stroke-width="4"/>
-  <circle cx="78" cy="146" r="10" fill="white"/><circle cx="108" cy="146" r="10" fill="white"/>
-  <circle cx="81" cy="147" r="5"/><circle cx="111" cy="147" r="5"/>
-  <path d="M84 161q9 8 18 0" stroke="#222" stroke-width="4" fill="none"/>
-  <path d="M135 135h36v22q-4 20-18 26q-14-6-18-26z" fill="#4d7cff" stroke="#66758a" stroke-width="4"/>
 </svg>
