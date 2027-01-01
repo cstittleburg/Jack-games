@@ -42,3 +42,13 @@ test('every game has a picture, and the picture is what you click on the menu', 
     assert.ok(link.includes(`src="${picture}"`), `${name}'s menu link does not show its picture`);
   }
 });
+
+test('the page is set up for fingers on an iPhone', () => {
+  const style = readFileSync(new URL('style.css', root), 'utf8');
+  // On iPhones 100vh includes the space hidden behind the browser's toolbars; 100svh does not.
+  assert.doesNotMatch(style, /\d+vh/);
+  assert.match(style, /100svh/);
+  const body = style.match(/body \{([^}]*)\}/)[1];
+  assert.match(body, /-webkit-user-select: none/); // holding a finger must not select text
+  assert.match(body, /touch-action: manipulation/); // double tapping must not zoom
+});
