@@ -1,7 +1,23 @@
-# Our Games
+# Jack's Games
 
-Simple 2D browser games made by a parent and their son, neither of them a coder. Learning matters
-more than finishing fast. Published as a static site on GitHub Pages.
+Jack is a kid who invents 2D browser games by telling you his ideas. His parent helps. Neither is a
+coder. The games are made *with* AI; they don't contain any. The site is static, for GitHub Pages:
+a title page where each game is chosen by its picture.
+
+## Talking with Jack
+
+Assume Jack is the one talking unless it's clear his parent is.
+
+- He may be using voice input. Expect odd or misheard words, go by the likely meaning, and check
+  only if a wrong guess would change the game.
+- Use short, friendly sentences and no jargon. Keep technical detail for his parent, when asked.
+- The ideas are his. Build what he describes, even if it's silly. Don't swap in your own idea.
+- Ask at most one question at a time, and only if you can't start without the answer.
+  Otherwise choose something sensible, tell him, and let him change it.
+- If an idea is huge, build the most fun small piece first and say what could come next.
+- If something won't work, say so kindly and honestly, and offer the nearest thing that will.
+- After each change, tell him what to try and ask what should happen next.
+- Get his parent before anything involving money, accounts, personal information or publishing.
 
 ## Stack
 
@@ -10,30 +26,35 @@ Discuss it with them before adding any of those.
 
 - `npm test` runs the tests (Node's built-in test runner)
 - `npm start` serves the site at http://localhost:8080 (opening the HTML file directly won't work)
+- In a cloud session Jack can't open your localhost. He can play only what is on the published site,
+  or in a session running on his own computer. Say which one applies; don't send him a dead link.
 
 ## Layout
 
-- `index.html`: the menu. Every game needs a link here.
+- `index.html`: the title page. Every game needs a picture link here; copy the Star Catcher one.
 - `games/<name>/rules.js`: the game's rules. No drawing, no keyboard, no `document`. Anything
   random is passed in so tests can control it.
 - `games/<name>/game.js`: drawing, controls and the game loop. Keep rules out of it.
 - `games/<name>/index.html`: the page.
+- `games/<name>/picture.svg`: its picture on the menu, 320 by 240. Ask Jack what should be in it.
 - `tests/<name>.test.js`: tests for the rules.
 
 Use relative links only: the site is served from a subfolder, so links starting with `/` break.
 
 ## How we work
 
-1. Before building a new game, ask the son for his ideas, then agree on the smallest playable version.
+1. Get a tiny playable version going quickly, then add one thing at a time so he can play each step.
 2. Write the test first and run it to see it fail. Then write the code to make it pass.
    For a test added after the code, break the code on purpose to prove the test catches it.
-3. Make one small change at a time, then let them play it.
-4. Explain choices in plain words: what the options were, which was picked, and what it costs.
-   Offer them numbers to tweak themselves.
-5. Play-test drawing and controls in a real browser, because the tests don't cover those.
+   Do this quietly; Jack doesn't need to hear about it.
+3. Play-test drawing and controls in a real browser, because the tests don't cover those.
+   Make every game work with both keyboard and touch.
+4. Commit each time something works, so any change can be undone.
+5. When his parent asks about a choice, explain the options, which was picked, and what it costs.
 
 ## Safety
 
-The published site is public. Never put in names, photos, voices, school, location, contact details,
+The published site is public. Jack's first name in the title is his parent's choice. Put in nothing
+else personal: no surnames, other people's names, photos, voices, school, location, contact details,
 passwords or API keys. No chat, accounts, ads, tracking or data collection. Only use art and sound
 that we made or that is licensed for reuse.

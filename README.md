@@ -1,6 +1,12 @@
-# Our Games
+# Jack's Games
 
-2D browser games we make together with Claude Code.
+2D browser games Jack invents and builds by talking to Claude Code.
+
+## Start a new game
+
+Open a Claude Code session on this repository and say the idea out loud, such as
+"I want a game where a shark eats pizza." Claude builds a small version, then you play it
+and say what to change.
 
 ## Play on your own computer
 

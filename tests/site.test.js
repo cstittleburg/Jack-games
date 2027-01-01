@@ -28,3 +28,17 @@ test('every game has a test file', () => {
     assert.ok(existsSync(new URL(`tests/${name}.test.js`, root)), `${name} has no tests`);
   }
 });
+
+test("the title page says Jack's Games", () => {
+  assert.match(menu, /<h1>Jack's Games<\/h1>/);
+  assert.match(menu, /<title>Jack's Games<\/title>/);
+});
+
+test('every game has a picture, and the picture is what you click on the menu', () => {
+  for (const name of games) {
+    const picture = `games/${name}/picture.svg`;
+    assert.ok(existsSync(new URL(picture, root)), `${name} has no picture.svg`);
+    const link = menu.split(`href="games/${name}/"`)[1]?.split('</a>')[0] ?? '';
+    assert.ok(link.includes(`src="${picture}"`), `${name}'s menu link does not show its picture`);
+  }
+});
